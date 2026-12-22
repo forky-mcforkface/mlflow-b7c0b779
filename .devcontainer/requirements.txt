@@ -639,7 +639,7 @@ sqlalchemy==2.0.22
     #   -r core-requirements.txt
     #   alembic
     #   mlflow
-sqlparse==0.4.4
+sqlparse==0.6.1
     # via
     #   -r skinny-requirements.txt
     #   mlflow
