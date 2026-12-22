@@ -390,7 +390,7 @@ numpy==1.24.4
     #   xgboost
 oauthlib==3.2.2
     # via databricks-cli
-orjson==3.9.9
+orjson==3.13.0
     # via mlserver
 packaging==23.2
     # via
