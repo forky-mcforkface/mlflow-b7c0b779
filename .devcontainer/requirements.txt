@@ -467,7 +467,7 @@ py-grpc-prometheus==0.7.0
     # via mlserver
 py4j==0.10.9.7
     # via hyperopt
-pyarrow==13.0.0
+pyarrow==26.0.1
     # via
     #   -r core-requirements.txt
     #   datasets
